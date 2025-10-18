@@ -1,0 +1,46 @@
+{
+  "kankan": {
+    "password": "380277ea5ba06f251397f3018e7ffd30a3a3c55a179892e5f896ae97d244c149",
+    "balance": 0.0,
+    "transactions": [
+      {
+        "user": "kankan",
+        "plan": "4 Hours",
+        "amount": 2000,
+        "date": "2024-03-15"
+      }
+    ]
+  },
+  "makeen": {
+    "password": "380277ea5ba06f251397f3018e7ffd30a3a3c55a179892e5f896ae97d244c149",
+    "balance": 0.0,
+    "transactions": [
+      {
+        "user": "makeen",
+        "plan": "6 Hours",
+        "amount": 3000,
+        "agent": "+211928600867",
+        "date": "2025-03-10 20:28:57"
+      }
+    ],
+    "subscriptions": [
+      {
+        "plan": "6 Hours",
+        "start": "2025-03-10T20:28:47.175097",
+        "end": "2025-03-11T02:28:47.175097",
+        "duration": 6
+      }
+    ]
+  },
+  "sudan": {
+    "password": "9ad54abddfc04f9e78f155436dc4398ee8d64d2a669258b266978615ab11a395",
+    "balance": 1000,
+    "subscriptions": [
+      {
+        "plan": "2 Hours",
+        "start": "2025-03-10T23:56:06.844005",
+        "end": "2025-03-11T01:56:06.844005"
+      }
+    ]
+  }
+}
